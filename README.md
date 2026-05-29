@@ -1,1 +1,6 @@
 # appointments_and_shift_management_system
+
+Ahora actua como un desarrollador de software fullstack y crea una aplicacion web desde cero utilizando JAVA y spring Framework para el backend con una arquitectura Hexagonal. Para el frontend utiliza html, css, javascript y tailwind. La base de datos será en MySQL bajo el modelo entidad-relacion (Es la misma que ya creamos). Utiliza DTO's para los  req's y res's.
+No hagas el proyecto, dame el paso a paso para yo irlo implementando. En caso de tener alguna duda o pregunta te lo haré saber.
+La aplicacion es un sistema de gestion de citas y turnos para la empresa domiciliaria Salud en Casa ALAS. La idea es crear una plataforma donde se le asignen pacientes a las enfermeras con sus respectivos datos y esten organizado por fecha y hhora.  
+EL flujo de la aplicacion seria: el admin ingresa a la aplicación, le asigna los pacientes  a las enfermeras. cada enfermera ingresa con su usuario y puede ver los pacientes asignados en tiempo real, contactarlos en caso de ser necesario y ver la ubicacion utilizando la api de waze o google maps para ir donde el paciente. 
